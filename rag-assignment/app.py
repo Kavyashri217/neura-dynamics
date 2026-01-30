@@ -1,8 +1,8 @@
-from langchain_community.document_loaders import TextLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_openai import OpenAIEmbeddings, ChatOpenAI
-from langchain_community.vectorstores import FAISS
-from langchain.chains import RetrievalQA
+from langchain_community.document_loaders import TextLoader # type: ignore
+from langchain_text_splitters import RecursiveCharacterTextSplitter # type: ignore
+from langchain_openai import OpenAIEmbeddings, ChatOpenAI # type: ignore
+from langchain_community.vectorstores import FAISS # type: ignore
+from langchain.chains import RetrievalQA # type: ignore
 
 # Load document
 loader = TextLoader("policies/refund.txt")
